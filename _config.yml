@@ -1,8 +1,8 @@
-title: "Blog técnico de David Portillo"
-description: "Blog personal sobre administración de sistemas y tecnologías web"
-author: "David Portillo"
+title: Blog técnico de David Portillo
+description: Blog personal sobre administración de sistemas y tecnologías web
+author: David Portillo
 theme: minima
 lang: es
-baseurl: "https://portillopp.github.io"
-url: "https://portillopp.github.io"
+baseurl: /blog-portillo-iaw
+url: https://portillopp.github.io
 show_excerpts: true
